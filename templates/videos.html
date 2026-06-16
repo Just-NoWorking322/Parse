@@ -1,0 +1,11 @@
+<h1>Видео</h1>
+
+{% for video in object_list %}
+
+    <h3>{{ video.title }}</h3>
+
+    <p>{{ video.channel }}</p>
+
+    <p>{{ video.views }}</p>
+
+{% endfor %}
